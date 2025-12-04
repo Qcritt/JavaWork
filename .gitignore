@@ -1,0 +1,8 @@
+*.class
+*.log
+*.tmp
+*.swp
+.DS_Store
+bin/
+out/
+build/
